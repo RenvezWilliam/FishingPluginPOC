@@ -1,0 +1,4 @@
+name: fishing
+main: fr.heko.Main
+version: 0.1-POC
+api-version: 1.21
